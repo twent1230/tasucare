@@ -76,8 +76,7 @@ footer a{margin-right:16px}
     return;
   }
   a.href = 'tasucare://join/' + t;
-  // 開いたときに、自動でアプリを開いてみる
-  setTimeout(function () { location.href = a.href; }, 300);
+  // 自動では開かない（アプリが入っていない人に、Safariの警告が出るため）
 })();
 </script>
 
